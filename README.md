@@ -1,2 +1,3 @@
-# You mean you want to waste my time? you'd better ask the mirror.
-## ask him who is fake among us
+<p align="center">
+  <img src="./glitch-banner.svg" alt="Banner glitch" width="100%">
+</p>
