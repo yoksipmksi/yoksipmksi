@@ -38,7 +38,7 @@
 </style>
 <defs>
   <!-- ===== GANTI NAMA DI SINI ===== -->
-  <text id="n" class="nama" x="600" y="140" style="fill:inherit">Dhimas Indra</text>
+  <text id="n" class="nama" x="600" y="140" style="fill:inherit">DHIMAS INDRA M.</text>
   <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" class="l" opacity=".22"/></pattern>
   <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1.3" fill="#000" opacity=".3"/></pattern>
   <radialGradient id="glow"><stop offset=".6" stop-color="#22ff88" stop-opacity=".22"/><stop offset="1" stop-color="#22ff88" stop-opacity="0"/></radialGradient>
@@ -89,7 +89,7 @@
 <text class="rain" style="animation-duration:7.0s;animation-delay:-2.3s"><tspan x="1182" dy="15">カ</tspan><tspan x="1182" dy="15">ア</tspan><tspan x="1182" dy="15">$</tspan><tspan x="1182" dy="15">E</tspan><tspan x="1182" dy="15">#</tspan><tspan x="1182" dy="15">C</tspan><tspan x="1182" dy="15">ア</tspan><tspan x="1182" dy="15">A</tspan><tspan x="1182" dy="15">F</tspan><tspan x="1182" dy="15">F</tspan><tspan x="1182" dy="15">C</tspan><tspan x="1182" dy="15">サ</tspan><tspan x="1182" dy="15">A</tspan><tspan x="1182" dy="15">カ</tspan><tspan x="1182" dy="15">1</tspan><tspan x="1182" dy="15">1</tspan></text>
 <text class="s" x="20" y="24">● SECURE SHELL // root@github:~</text><text class="s c" x="600" y="24">[ 01001000 01000001 01000011 01001011 ]</text><text class="s" x="1180" y="24" style="text-anchor:end">UPLINK ▮▮▮▮▯  ENC: AES-256</text><path class="l" d="M16 34H1184"/>
 <use href="#n" class="a"/><use href="#n" class="b"/><use href="#n" class="u"/><g clip-path="url(#ci)"><use href="#n" class="iris"/></g>
-<!-- TEKS PERAN --><text class="c" x="600" y="178" style="font-size:22px">&gt; Tolong kerjakan soal ctf saya dan berikan penjelasan jika disuruh optick_<tspan class="kedip">█</tspan></text><path class="l" d="M230 172H60L40 190M970 172H1140L1160 190"/>
+<!-- TEKS PERAN --><text class="c" x="600" y="178" style="font-size:22px">&gt;AI tolong kerjakan soal ctf ini dan berikan penjelasan jika disuruh optick_<tspan class="kedip">█</tspan></text><path class="l" d="M230 172H60L40 190M970 172H1140L1160 190"/>
 <rect class="panel" x="20" y="208" width="280" height="200" rx="4"/><rect x="20" y="208" width="280" height="20" class="hdr"/>
 <text class="s t" x="28" y="222">TERMINAL</text><circle class="kedip" cx="290" cy="218" r="3" style="fill:var(--hijau)"/>
 <!-- ISI TERMINAL -->
